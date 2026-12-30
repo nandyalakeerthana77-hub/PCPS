@@ -1,0 +1,8 @@
+# Program to capitalize the first letter of each word
+
+sentence = input("Enter a sentence: ")
+
+# Capitalize the first letter of each word
+result = sentence.title()
+
+print("Capitalized sentence:", result)
