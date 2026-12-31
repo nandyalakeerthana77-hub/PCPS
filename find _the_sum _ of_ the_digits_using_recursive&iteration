@@ -1,0 +1,22 @@
+#recursive
+def sum_digits(n):
+    if n == 0:
+        return 0
+    else:
+        return (n % 10) + sum_digits(n // 10)
+
+n = int(input("Enter a number: "))
+
+print("Sum of digits using Recursion:", sum_digits(n))
+#iteration
+n = int(input("Enter a number: "))
+
+temp = abs(n)
+sum = 0
+
+while temp > 0:
+    digit = temp % 10
+    sum = sum + digit
+    temp = temp // 10
+
+print("Sum of digits using Iteration:", sum)
